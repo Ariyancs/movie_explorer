@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Explorer</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+    <header>
+        <h1>Movie Explorer</h1>
+    </header>
+    
+    <main>
+        <section id="search-section">
+            <h2>Find Movies</h2>
+            <input type="text" id="movie-input" placeholder="Enter movie title (e.g., Star Wars)...">
+            <button id="search-button">Search</button>
+        </section>
+
+        <section id="results-section">
+            <h2>Search Results</h2>
+            <div id="loading-spinner" class="hidden">
+                <div class="spinner"></div>
+                <p>Loading movies...</p>
+            </div>
+            <div id="movie-results" class="results-grid">
+                <p>Search for a movie title to see results.</p>
+            </div>
+        </section>
+
+        <section id="favorites-section">
+            <h2>My Favorites </h2>
+            <div id="favorites-list" class="results-grid">
+                <p>No favorites saved yet.</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
